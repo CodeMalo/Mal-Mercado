@@ -1,132 +1,132 @@
 {
- "actualizado": "2026-12-05",
- "corte": "2026-11-28",
- "semana_de": "2026-11-28",
+ "actualizado": "2026-12-06",
+ "corte": "2026-11-29",
+ "semana_de": "2026-11-29",
  "conversacion": [
   {
    "ticker": "NVDA",
    "nombre": "NVIDIA",
-   "menciones": 1028,
-   "sentimiento": 0.438
-  },
-  {
-   "ticker": "MU",
-   "nombre": "Micron",
-   "menciones": 303,
-   "sentimiento": 0.771
+   "menciones": 606,
+   "sentimiento": 0.598
   },
   {
    "ticker": "AMD",
    "nombre": "AMD",
-   "menciones": 269,
-   "sentimiento": 0.75
+   "menciones": 187,
+   "sentimiento": 0.667
+  },
+  {
+   "ticker": "MU",
+   "nombre": "Micron",
+   "menciones": 186,
+   "sentimiento": 0.86
   },
   {
    "ticker": "VOO",
    "nombre": "Vanguard S&P 500 ETF",
-   "menciones": 253,
+   "menciones": 169,
    "sentimiento": 0.753
-  },
-  {
-   "ticker": "AAPL",
-   "nombre": "Apple",
-   "menciones": 187,
-   "sentimiento": 0.369
-  },
-  {
-   "ticker": "GOOGL",
-   "nombre": "Alphabet",
-   "menciones": 172,
-   "sentimiento": 1.0
   },
   {
    "ticker": "TSLA",
    "nombre": "Tesla",
-   "menciones": 167,
-   "sentimiento": 0.639
+   "menciones": 149,
+   "sentimiento": 0.542
+  },
+  {
+   "ticker": "AAPL",
+   "nombre": "Apple",
+   "menciones": 137,
+   "sentimiento": 0.535
+  },
+  {
+   "ticker": "GOOGL",
+   "nombre": "Alphabet",
+   "menciones": 132,
+   "sentimiento": 0.778
   },
   {
    "ticker": "MSFT",
    "nombre": "Microsoft",
-   "menciones": 135,
-   "sentimiento": 1.0
+   "menciones": 125,
+   "sentimiento": 0.5
   },
   {
    "ticker": "MSTR",
    "nombre": "MicroStrategy",
-   "menciones": 132,
-   "sentimiento": 0.379
+   "menciones": 120,
+   "sentimiento": -0.004
   },
   {
-   "ticker": "COST",
-   "nombre": "Costco",
-   "menciones": 126,
-   "sentimiento": 0.685
+   "ticker": "AMZN",
+   "nombre": "Amazon",
+   "menciones": 107,
+   "sentimiento": 0.3
   }
  ],
  "radar": [
   {
-   "ticker": "ES",
-   "menciones_reddit": 16,
-   "ret_1m": 0.0915,
-   "ret_3m": 0.0429
+   "ticker": "YOU",
+   "menciones_reddit": 10,
+   "ret_1m": 0.2249,
+   "ret_3m": 0.2872
   },
   {
    "ticker": "DTE",
-   "menciones_reddit": 26,
+   "menciones_reddit": 27,
    "ret_1m": 0.045,
    "ret_3m": 0.0243
   },
   {
-   "ticker": "SAP",
-   "menciones_reddit": 23,
-   "ret_1m": -0.0983,
-   "ret_3m": -0.0356
+   "ticker": "MAGA",
+   "menciones_reddit": 11,
+   "ret_1m": 0.0097,
+   "ret_3m": -0.007
   },
   {
    "ticker": "NP",
-   "menciones_reddit": 18,
+   "menciones_reddit": 19,
    "ret_1m": -0.0329,
    "ret_3m": -0.1583
   },
   {
    "ticker": "SPY",
-   "menciones_reddit": 159,
+   "menciones_reddit": 68,
    "ret_1m": -0.057,
    "ret_3m": -0.051
   }
  ],
- "cierre": "2026-12-05",
+ "cierre": "2026-12-06",
  "base": 100,
  "total": {
-  "entradas": 418,
-  "invertido": 41800,
-  "valor": 37738.18,
-  "valor_voo": 40229.72,
-  "ganan": 118,
+  "entradas": 421,
+  "invertido": 42100,
+  "valor": 38150.56,
+  "valor_voo": 40529.54,
+  "ganan": 120,
   "activos": 31,
-  "ret": -0.09717,
-  "ret_voo": -0.03757
+  "ret": -0.09381,
+  "ret_voo": -0.0373
  },
  "total_nucleo": {
-  "entradas": 137,
-  "invertido": 13700,
-  "valor": 13184.4,
-  "valor_voo": 13184.4,
+  "entradas": 138,
+  "invertido": 13800,
+  "valor": 13284.34,
+  "valor_voo": 13284.34,
   "ganan": 0,
   "activos": 1,
-  "ret": -0.03764,
-  "ret_voo": -0.03764
+  "ret": -0.03737,
+  "ret_voo": -0.03737
  },
  "total_jugadas": {
-  "entradas": 281,
-  "invertido": 28100,
-  "valor": 24553.78,
-  "valor_voo": 27045.32,
-  "ganan": 118,
+  "entradas": 283,
+  "invertido": 28300,
+  "valor": 24866.22,
+  "valor_voo": 27245.2,
+  "ganan": 120,
   "activos": 30,
-  "ret": -0.1262,
-  "ret_voo": -0.03753
+  "ret": -0.12133,
+  "ret_voo": -0.03727
  },
  "serie": [
   {
@@ -651,28 +651,28 @@
   },
   {
    "fecha": "2026-11-30",
-   "invertido": 41800,
-   "valor": 38004.7
+   "invertido": 42100,
+   "valor": 38306.35
   },
   {
    "fecha": "2026-12-01",
-   "invertido": 41800,
-   "valor": 38606.0
+   "invertido": 42100,
+   "valor": 38909.26
   },
   {
    "fecha": "2026-12-02",
-   "invertido": 41800,
-   "valor": 38740.08
+   "invertido": 42100,
+   "valor": 39046.02
   },
   {
    "fecha": "2026-12-03",
-   "invertido": 41800,
-   "valor": 38430.5
+   "invertido": 42100,
+   "valor": 38733.97
   },
   {
    "fecha": "2026-12-04",
-   "invertido": 41800,
-   "valor": 37795.48
+   "invertido": 42100,
+   "valor": 38099.88
   }
  ]
 }
